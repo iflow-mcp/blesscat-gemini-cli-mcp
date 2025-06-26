@@ -1,0 +1,25 @@
+{
+  "name": "gemini-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Gemini CLI integration",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "gemini",
+    "cli",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
